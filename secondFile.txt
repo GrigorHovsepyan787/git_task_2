@@ -1,6 +1,11 @@
 second line 1
+HEAD
 git_1 edit line 2
 git_1 edit line 3
+
+git_2 edit line 2
+git_2 edit line 3
+git_2
 second line 4
 second line 5
 second line 6
